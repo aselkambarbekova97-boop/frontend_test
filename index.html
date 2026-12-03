@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ky">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nomad Travel | Кыргызстанды ач</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#home">NOMAD TRAVEL</a>
+
+      <button class="navbar-toggler" type="button"
+        data-bs-toggle="collapse" data-bs-target="#navbarMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#about">Биз жөнүндө</a></li>
+          <li class="nav-item"><a class="nav-link" href="#tours">Турлар</a></li>
+          <li class="nav-item"><a class="nav-link" href="#advantages">Артыкчылыктар</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Байланыш</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-content">
+        <p class="eyebrow">КЫРГЫЗСТАНДЫН КООЗДУГУН АЧ</p>
+        <h1>Жаратылышка жакын.<br>Өзүңө жакын.</h1>
+        <p>Тоолор, көлдөр жана эстен кеткис көз ирмемдер.</p>
+        <a href="#tours" class="btn btn-success btn-lg">Турларды көрүү</a>
+      </div>
+    </section>
+    <section class="section" id="about">
+      <div class="container">
+        <div class="row align-items-center g-4">
+          <div class="col-md-6">
+            <img class="about-image"
+              src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1000&q=80"
+              alt="Кыргызстандын бийик тоолору">
+          </div>
+
+          <div class="col-md-6">
+            <p class="eyebrow">БИЗ КИМБИЗ?</p>
+            <h2>Ар бир сапарда өзгөчө окуя бар.</h2>
+            <p>
+              Nomad Travel — Кыргызстанды сүйгөн жергиликтүү
+              саякат командасы. Биз өлкөбүздүн кооз жерлерин
+              сиздер менен бирге ачабыз.
+            </p>
+            <a href="#contact" class="btn btn-dark">Сапарды планда</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section tours-section" id="tours">
+      <div class="container">
+        <div class="text-center mb-4">
+          <p class="eyebrow">ТАНДАЛГАН БАГЫТТАР</p>
+          <h2>Кийинки саякатың кайсы?</h2>
+          <p>Өзүңө жаккан багытты танда.</p>
+        </div>
+
+        <div class="filters text-center mb-4">
+          <button class="filter-btn active" data-filter="all">Баары</button>
+          <button class="filter-btn" data-filter="lake">Көлдөр</button>
+          <button class="filter-btn" data-filter="mountain">Тоолор</button>
+          <button class="filter-btn" data-filter="culture">Маданият</button>
+        </div>
+
+        <div class="row g-4" id="tourList"></div>
+        <p class="text-center mt-3" id="savedCount">Сакталган турлар: 0</p>
+      </div>
+    </section>
+
+    <section class="quote-section">
+      <div class="container text-center">
+        <h2>“Тоолор чакырганда,<br>жүрөк жооп берет.”</h2>
+        <p>Кыргызстандын ар бир бурчунда сени күтүп турган окуя бар.</p>
+      </div>
+    </section>
+    <section class="section" id="advantages">
+      <div class="container">
+        <div class="text-center mb-5">
+          <p class="eyebrow">ЭМНЕ ҮЧҮН NOMAD?</p>
+          <h2>Биз менен саякатта</h2>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-4">
+            <article class="advantage-card">
+              <h3>Жергиликтүү гиддер</h3>
+              <p>Аймакты жакшы билген тажрыйбалуу команда.</p>
+            </article>
+          </div>
+
+          <div class="col-md-4">
+            <article class="advantage-card">
+              <h3>Ыңгайлуу маршрут</h3>
+              <p>Кооз жерлерди камтыган пландалган сапарлар.</p>
+            </article>
+          </div>
+
+          <div class="col-md-4">
+            <article class="advantage-card">
+              <h3>Коопсуз саякат</h3>
+              <p>Сапарыңызда ыңгайлуулукка көңүл бурабыз.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="row g-5">
+          <div class="col-md-5">
+            <p class="eyebrow">КИЙИНКИ САПАРЫҢДЫ БАШТА</p>
+            <h2>Саякат жөнүндө сүйлөшөлү.</h2>
+            <p>Формага маалыматыңды калтыр.</p>
+            <p>Бишкек, Кыргызстан</p>
+            <p>hello@nomadtravel.kg</p>
+          </div>
+
+          <div class="col-md-7">
+            <form id="contactForm" novalidate>
+              <label for="name" class="form-label">Атың</label>
+              <input class="form-control" id="name" type="text"
+                placeholder="Атыңды жаз" required minlength="2">
+
+              <label for="email" class="form-label mt-3">Email</label>
+              <input class="form-control" id="email" type="email"
+                placeholder="name@example.com" required>
+
+              <label for="message" class="form-label mt-3">Билдирүү</label>
+              <textarea class="form-control" id="message" rows="4"
+                placeholder="Кайсы жакка саякаттагың келет?"
+                required minlength="5"></textarea>
+
+              <button class="btn btn-success w-100 mt-4" type="submit">
+                Билдирүү жөнөтүү
+              </button>
+
+              <p id="formMessage" class="mt-3" role="status"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container text-center">
+      <h4>NOMAD TRAVEL</h4>
+      <p>Кыргызстандын кооздугун бирге ачалы.</p>
+      <p>©️ <span id="year"></span> Nomad Travel</p>
+    </div>
+  </footer>
+
+  <div class="toast-message" id="toastMessage"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
